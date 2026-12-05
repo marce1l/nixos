@@ -18,6 +18,7 @@
     caddy
     golangci-lint
     tailwindcss
+    goose
 
     # Additional applications.
     anydesk

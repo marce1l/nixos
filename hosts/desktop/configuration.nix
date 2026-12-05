@@ -19,6 +19,8 @@
     powerManagement.enable = true;
   };
 
+  services.tailscale.enable = true;
+
   security.pki.certificateFiles = [
     ./certificates/caddy-local-root.crt
   ];
